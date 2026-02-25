@@ -82,7 +82,6 @@
     },
     "calendarSync": {
         "addMeetingURL": "Tilføj et mødelink",
-        "confirmAddLink": "Ønsker du at tilføje et ClubApp link til denne aftale?",
         "confirmAddLink": "Vil du tilføje et Jitsi-link til denne begivenhed?",
         "error": {
             "appConfiguration": "Kalenderintegration er ikke konfigureret korrekt.",
