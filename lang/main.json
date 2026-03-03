@@ -1150,7 +1150,7 @@
         "recordAudioAndVideo": "Record audio and video",
         "recordTranscription": "Record transcription",
         "saveLocalRecording": "Save recording file locally (Beta)",
-        "serviceDescription": "Your recording will be saved by the recording service",
+        "serviceDescription": "Your recording will be saved by the recording service, and you can access it later",
         "serviceDescriptionCloud": "Cloud recording",
         "serviceDescriptionCloudInfo": "Recorded meetings are automatically cleared 24h after their recording time.",
         "serviceName": "Recording service",

@@ -919,7 +919,7 @@
         "pending": "التحضير لتسجيل المُلتقى…",
         "rec": "تسجيل",
         "saveLocalRecording": "حفظ ملف التسجيل محليا",
-        "serviceDescription": "ستحفظ خدمة التسجيل الفيديو المستجل",
+        "serviceDescription": "سيتم حفظ الفيديو المسجل في التخزين السحابي ويمكنك الوصول إليه لاحقاً",
         "serviceDescriptionCloud": "تسجيل سحابي",
         "serviceDescriptionCloudInfo": "يتم مسح المُلتقيات المسجلة تلقائيًا بعد 24 ساعة من وقت التسجيل.",
         "serviceName": "خدمة التسجيل",
@@ -1045,8 +1045,8 @@
         "title": "يريد {{app}} استعمال الميكروفون والكاميرا خاصَّتك."
     },
     "suspendedoverlay": {
-        "rejoinKeyTitle": "المنطقة",
-        "text": "اضغط على زر <i>المنطقة</i> لإعادة الاتصال.",
+        "rejoinKeyTitle": "أعد الانضمام",
+        "text": "اضغط على زر <i>أعد الانضمام</i> لإعادة الاتصال.",
         "title": "قُطِع اتصال الفيديو لدخول هذا الحاسوب في وضع النوم."
     },
     "termsView": {
@@ -1117,7 +1117,7 @@
             "silence": "Silence",
             "speakerStats": "اظهِر/اخفِ حالة المتحدث",
             "surprised": "مندهش",
-            "tileView": "اظهِر/اخفِ عرض العنوان",
+            "tileView": "بدِّل عرض المربعات",
             "toggleCamera": "بدِّل الكاميرا",
             "toggleFilmstrip": "بدِّل وضع الشريط السينمائي (filmstrip)",
             "videoblur": "استعمل/اخرج من وضع تغبيش خلفية الفيديو",
@@ -1143,10 +1143,10 @@
         "e2ee": "تعمية طرف-لطرف",
         "embedMeeting": "ضمِّن المُلتقى",
         "endConference": "إنهاء الاجتماع للجميع",
-        "enterFullScreen": "تعمية طرف-لطرف",
-        "enterTileView": "عرض بشاشة كاملة",
-        "exitFullScreen": "أدخل عنوان العرض",
-        "exitTileView": "اخرج من وضع الشاشة الكاملة",
+        "enterFullScreen": "عرض الشاشة الكاملة",
+        "enterTileView": "ادخل عرض المربعات",
+        "exitFullScreen": "اخرج من الشاشة الكاملة",
+        "exitTileView": "اخرج من عرض المربعات",
         "feedback": "أبدِ رأيك",
         "giphy": "تبديل قائمة GIPHY",
         "hangup": "غادر",
@@ -1206,7 +1206,7 @@
         "stopSubtitles": "أخفِ الترجمة",
         "surprised": "مندهش",
         "talkWhileMutedPopup": "أتحاول التحدث؟ الميكروفون لديك مكتوم.",
-        "tileViewToggle": "بدِّل عنوان العرض",
+        "tileViewToggle": "بدِّل عرض المربعات",
         "toggleCamera": "بدِّل الكاميرا",
         "videoSettings": "اعدادات الفيديو",
         "videomute": "استعمل / أوقف الكاميرا"
